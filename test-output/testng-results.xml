@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-24T09:55:09 IST" name="Default suite" finished-at="2025-09-24T09:55:53 IST" duration-ms="44405">
+    <groups>
+    </groups>
+    <test started-at="2025-09-24T09:55:09 IST" name="Default test" finished-at="2025-09-24T09:55:53 IST" duration-ms="44405">
+      <class name="testScripts.LoginTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:09 IST" name="beforeSuite" finished-at="2025-09-24T09:55:09 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:09 IST" name="setUp" finished-at="2025-09-24T09:55:27 IST" duration-ms="17823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:27 IST" name="beforeMethod" finished-at="2025-09-24T09:55:32 IST" duration-ms="5024" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testScripts.LoginTest.loginToEthihad() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="loginToEthihad()[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:32 IST" name="loginToEthihad" description="Verify successful login with valid credentials" finished-at="2025-09-24T09:55:52 IST" duration-ms="20010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToEthihad -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:52 IST" name="afterMethod" finished-at="2025-09-24T09:55:52 IST" duration-ms="457" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginToEthihad status=SUCCESS method=LoginTest.loginToEthihad()[pri:0, instance:testScripts.LoginTest@5aa9e4eb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:52 IST" name="tearDown" finished-at="2025-09-24T09:55:53 IST" duration-ms="1068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:testScripts.LoginTest@5aa9e4eb]" started-at="2025-09-24T09:55:54 IST" name="afterSuite" finished-at="2025-09-24T09:55:54 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- testScripts.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

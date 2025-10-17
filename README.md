@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Etihad_ippc
+=======
+# EY-SEL-iGrade
+>>>>>>> 247bf27 (Initial commit)
 
 
 
@@ -15,14 +19,22 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
+<<<<<<< HEAD
 git remote add origin https://gitlab.anugraha.co/productdev/etihad_ippc.git
+=======
+git remote add origin https://gitlab.anugraha.co/qa/ey-sel-igrade.git
+>>>>>>> 247bf27 (Initial commit)
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
+<<<<<<< HEAD
 - [ ] [Set up project integrations](https://gitlab.anugraha.co/productdev/etihad_ippc/-/settings/integrations)
+=======
+- [ ] [Set up project integrations](https://gitlab.anugraha.co/qa/ey-sel-igrade/-/settings/integrations)
+>>>>>>> 247bf27 (Initial commit)
 
 ## Collaborate with your team
 
